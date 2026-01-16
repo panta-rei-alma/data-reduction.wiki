@@ -1,5 +1,7 @@
 # What's in a filename?
 
+#### Note: This will be fleshed out more once we have more data
+
 A table providing an overview of Panta Rei targets and ALMA SGOUS/GOUS/MOUS IDs can be found here: https://github.com/panta-rei-alma/data-reduction/blob/main/tables/target_obs_ids.csv
 
 This information is used for building the directory structure and file names of all Panta Rei products. 
@@ -11,3 +13,10 @@ On Globus ([see wiki guide](https://github.com/panta-rei-alma/data-reduction/wik
 Inside each group folder, the files have names like
 
 `group.uid___A001_X3833_X64b9.lp_nperetto.AG221.9599m1.9932.7mTP.102.5-102.6GHz.cube.pbcor.fits`
+
+where
+
+* `X3833_X64b9` = GOUS ID
+* `AG221.9599m1.9932` = source name
+* `7mTP` = array combination
+* `102.5-102.6GHz` = frequency range of the cube
