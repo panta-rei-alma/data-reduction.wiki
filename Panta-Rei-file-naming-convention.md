@@ -1,0 +1,13 @@
+# What's in a filename?
+
+A table providing an overview of Panta Rei targets and ALMA SGOUS/GOUS/MOUS IDs can be found here: https://github.com/panta-rei-alma/data-reduction/blob/main/tables/target_obs_ids.csv
+
+This information is used for building the directory structure and file names of all Panta Rei products. 
+
+As per the guidelines for ALMA Large Program data deliverables, all group-level products must be grouped together in a relevant group-level directory. You can find more information on LP deliverables [here](https://almascience.eso.org/documents-and-tools/alma-large-program-data-products).
+
+On Globus ([see wiki guide](https://github.com/panta-rei-alma/data-reduction/wiki/Using-Globus-to-find-and-download-Panta-Rei-data)), all Panta Rei data can be found in `/data/`. Group level products (e.g., those produced by combined multi-array data) can be found in `/data/group.uid___A001_GOUSID.lp_nperetto/`, where the `GOUSID` can be found in the above table.
+
+Inside each group folder, the files have names like
+
+`group.uid___A001_X3833_X64b9.lp_nperetto.AG221.9599m1.9932.7mTP.102.5-102.6GHz.cube.pbcor.fits`
