@@ -1,6 +1,6 @@
 # What's in a filename?
 
-#### Note: This will be fleshed out more once we have more data
+[Note: This will be fleshed out more once we have more data]
 
 A table providing an overview of Panta Rei targets and ALMA SGOUS/GOUS/MOUS IDs can be found here: https://github.com/panta-rei-alma/data-reduction/blob/main/tables/target_obs_ids.csv
 
