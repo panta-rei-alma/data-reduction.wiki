@@ -48,3 +48,6 @@ To transfer file(s) from the `Panta Rei root` endpoint to your personal endpoint
 
 ### Using the CLI
 You can also transfer files directly from the command line using the CLI. You can find some examples on the [official CLI documentation](https://docs.globus.org/cli/examples/). There are also some examples that we used for ACES, e.g., [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/retrieval_scripts/globus_cli_template.sh).
+
+### Finding the data you want
+Here's a brief guide on directory structure and file naming conventions to find the files you want: https://github.com/panta-rei-alma/data-reduction/wiki/Panta-Rei-file-naming-convention
