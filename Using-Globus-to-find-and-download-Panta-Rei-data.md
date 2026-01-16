@@ -41,10 +41,10 @@ To transfer file(s) from the `Panta Rei root` endpoint to your personal endpoint
     * Note: at the time of writing, only a subset of the 7m + TP cubes are available. These can be found in `/data/group*`
 * Select your personal endpoint and the destination directory, then hit the "Start >" button to initiate the transfer request. (In the examples below, my personal endpoint is called `ACES_reduction`.)
 * Note that you can transfer multiple files/directories in a single transfer.
-* You can also do a direct download of a single file at a time (not directories) in the web browser without a personal endpoint by selecting the file and clicking the download button in the right hand pane.
 
 <img width="1497" height="700" alt="Screenshot 2026-01-16 at 16 02 45" src="https://github.com/user-attachments/assets/199acdf9-3f15-4075-b68d-66f781123555" />
 
+* You can also do a direct download of a single file at a time (not directories) in the web browser without a personal endpoint by selecting the file and clicking the download button in the right hand pane.
 
 ### Using the CLI
 You can also transfer files directly from the command line using the CLI. You can find some examples on the [official CLI documentation](https://docs.globus.org/cli/examples/). There are also some examples that we used for ACES, e.g., [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/retrieval_scripts/globus_cli_template.sh).
