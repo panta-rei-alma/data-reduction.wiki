@@ -1,6 +1,6 @@
 # Getting started
 ### Joining & navigating
-The first step is to give Dan Walker your email address that you used to register with Globus. Once added, you will receive an invitation to our `Panta Rei` group. Follow the link and register to join the group. Once this has been approved, you should see `Panta Rei` under the `Groups`. If you navigate the the "Endpoints" tab, you should see `Panta Rei root`.
+The first step is to give Dan Walker your email address that you used to register with Globus. Once added, you will receive an invitation to our `Panta Rei` group. Follow the link and register to join the group. Once this has been approved, you should see `Panta Rei` under the `Groups`. If you navigate the the "Collections" tab, you should see `Panta Rei root`.
 
 To navigate the directories containing Panta Rei data and related products, go to `File Manager > Collection:Panta Rei root > Path:/` and you should see something like this:
 
