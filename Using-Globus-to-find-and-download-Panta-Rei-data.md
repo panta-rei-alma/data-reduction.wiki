@@ -7,7 +7,10 @@ To navigate the directories containing Panta Rei data and related products, go t
 <img width="512" height="486" alt="Screenshot 2026-01-16 at 15 57 02" src="https://github.com/user-attachments/assets/0dc775cc-9671-45ec-96d3-b038bd9b407d" />
 
 ### Setting up a personal endpoint
-In order to download and upload files you need to set up a personal endpoint on the machine that you will be using to inspect/reduce the data. The installation instructions can be found here: [https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli](https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli). To summarise, you should run the following from the command line:
+In order to download and upload files you need to set up a personal endpoint on the machine that you will be using to inspect/reduce the data. 
+
+#### On Linux 
+The installation instructions can be found here: [https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli](https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli). To summarise, you should run the following from the command line:
 
 `wget https://downloads.globus.org/globus-connect-personal/linux/stable/globusconnectpersonal-latest.tgz`
 
@@ -18,6 +21,9 @@ In order to download and upload files you need to set up a personal endpoint on 
 `./globusconnectpersonal`
 
 This will then take you through the steps to log in and set up your personal end point.
+If you are doing this over ssh with no GUI available, then you should instead run:
+
+`./globusconnectpersonal -setup --no-gui`
 
 ### Connecting your personal endpoint
 Your personal endpoint needs to be online any time you want to transfer files to/from the `Panta Rei root` endpoint. This can be done via:
@@ -27,6 +33,10 @@ Your personal endpoint needs to be online any time you want to transfer files to
 or
 
 `./globusconnectpersonal -start &` (no GUI)
+
+#### On MacOS
+
+On a Mac, installation, setup, and connection are easy -- simply download the app and follow the instructions: https://docs.globus.org/globus-connect-personal/install/mac/
 
 ### Using the Command Line Interface (CLI)
 File transfers using Globus can be done via web browser. If you'd prefer to do things directly from the command line, you can install the CLI Python package: [https://docs.globus.org/cli/](https://docs.globus.org/cli/).
