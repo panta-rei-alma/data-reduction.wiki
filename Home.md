@@ -16,7 +16,6 @@ This wiki provides a description of the file naming convention, which is chosen 
 
 ### Data QA
 
-[Panta Rei data QA guide (TBD ...)](https://github.com/panta-rei-alma/data-reduction/wiki/Weblog-QA-guide)
+[Panta Rei data QA guide](https://github.com/panta-rei-alma/data-reduction/wiki/Weblog-QA-guide)
 
-We will use GitHub for our data quality assurance workflow. The above guide is under construction.
-In the meantime, you can find all issues for Panta Rei SBs here: https://github.com/orgs/panta-rei-alma/projects/1. Each issue in the project board contains information about an SB, including links to the weblog.
+We will use GitHub for our data quality assurance workflow. The above guide gives an overview of this workflow, including what to look out for and how to submit your QA review.
