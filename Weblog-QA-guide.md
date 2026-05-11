@@ -51,7 +51,7 @@ At present, the only products available for download via Globus are the array-co
 Information on how to use Globus to find and transfer data can be found through the Wiki homepage: [https://github.com/panta-rei-alma/data-reduction/wiki](https://github.com/panta-rei-alma/data-reduction/wiki)
 
 # Updating the GitHub issues
-Each SB has its own issue here: https://github.com/ACES-CMZ/reduction_ACES/projects/1
+Each SB has its own issue here: https://github.com/orgs/panta-rei-alma/projects/1
 
 Please make sure to update the relevant issue with your summary of the weblog/image review. There is a checklist at the top of each issue, so please check any tasks that have been completed.
 
