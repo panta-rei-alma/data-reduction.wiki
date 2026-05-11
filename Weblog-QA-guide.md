@@ -57,4 +57,8 @@ Each SB has its own issue here: https://github.com/orgs/panta-rei-alma/projects/
 
 Please make sure to update the relevant issue with your summary of the weblog/image review. There is a checklist at the top of each issue, so please check any tasks that have been completed.
 
-You should add comments to the issue, making note of any warnings and issues that you have spotted, and include any images/screenshots that may be relevant. If you think that some of the data needs to be re-calibrated or re-imaged, please make a note of this, and add the relevant label to the issue.
+You should add comments to the issue, making note of any warnings and issues that you have spotted, and include any images/screenshots that may be relevant. If you think that some of the data needs to be re-calibrated or re-imaged, please make a note of this.
+
+We have some preset labels to assign to issues, including `calibration issue`, `imaging issue`, `findcont issue`, and `TP baselines`. If you find such issues, please document them in the comment section, and apply the relevant label(s) to the issue. This helps us to filter by specific problems. 
+
+If you have any concerns or doubts that you think warrant follow-up discussion, please use the `Discuss` label, and move the issue to the `Needs Discussion` column of the project board. This will help us to find issues that need to be discussed amongst the team, which we can do async or during our TWG meetings.
