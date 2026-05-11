@@ -26,7 +26,7 @@ Please refer to [these slides](https://www.alma.ac.uk/nas/alma/Web/Meetings/2025
 ### Task warnings
 The easiest place to begin the weblog review is in the "By Task" tab at the top of the page. This will show you a list of the tasks executed by the pipeline, along with a QA score and any relevant warnings for each task. See the example below:
 
-<img width="1623" height="864" alt="Screenshot 2022-02-03 at 17 22 04" src="https://github.com/user-attachments/assets/ef2f78db-2cf1-4ee3-9b6a-543b575b8c15" />
+![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2017.22.04.png)
 
 While it is encouraged to review all pipeline stages, the main things to look out for here are warnings and low QA scores. The above example is not from Panta Rei, but shown as a reference. In this example, there are two amber warnings and one red. Amber warnings aren't always serious, but you should look into the task output to check.
 
