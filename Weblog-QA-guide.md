@@ -11,7 +11,7 @@
 * Every Panta Rei Scheduling Block (SB) has its own dedicated issue. The board of issues can be found here: [https://github.com/orgs/panta-rei-alma/projects/1](https://github.com/orgs/panta-rei-alma/projects/1)
 * SBs that are in the **Delivered** column are ready for QA.
 * If you are contributing to the data QA, please assign yourself to issues as and when you have availability to review them. To do this, click on the issue and you should see a section for `Assignees` in the upper right. You can assign yourself here.
-     * If you do not see this option, visit this link and request to join the team: [https://github.com/orgs/panta-rei-alma/teams/twg-contributors](https://github.com/orgs/panta-rei-alma/teams/twg-contributors). Once approved, you should now be able to assign yourself (or others).
+     * If you do not see this option, please email Dan Walker, who will add you to the twg team.
 * Each issue contains a summary of information in the issue body, including a link to the weblog -- this is what we will use for our QA.
 
 > **What even is a weblog?** The weblog is the HTML report that the ALMA pipeline produces for each SB during calibration and imaging. It documents every pipeline stage, the QA scores that were assigned, and the diagnostic plots/images that were generated. The link in each issue body opens that report in your browser.
