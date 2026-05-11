@@ -19,6 +19,8 @@ Our datasets are automatically processed and imaged by the ALMA pipeline, which 
 
 Below is a brief guide on how to perform the weblog QA.
 
+Please refer to [these slides](https://www.alma.ac.uk/nas/alma/Web/Meetings/2025/UKHybridWorkshop/WebLog_Review.pdf) to see a more detailed overview of the weblog (credit: George Bendo, UK ARC Node workshop).
+
 ### Task warnings
 The easiest place to begin the weblog review is in the "By Task" tab at the top of the page. This will show you a list of the tasks executed by the pipeline, along with a QA score and any relevant warnings for each task. See the example below:
 
